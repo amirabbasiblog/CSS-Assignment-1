@@ -1,0 +1,25 @@
+h1 {
+
+    font-size: 25px;
+    border-bottom: 10px solid teal;
+    letter-spacing: 30px;
+    color: white;
+    text-align: center;
+
+}
+
+div {
+    background-color: black;
+    width: 300px;
+    margin: auto;
+
+}
+
+body {
+    background-color: black;
+    font-family: sans-serif;
+}
+
+#one {
+    border: none;
+}
